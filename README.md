@@ -9,13 +9,11 @@ Build với .NET 8 SDK: `dotnet build Utilities/Utilities.csproj`. Thêm tham ch
 
 ## Ảnh giao diện ví dụ
 
-Ảnh dưới đây được render từ các form WinForms với dữ liệu mẫu.
+Ảnh đầu tiên là form WinForms với dữ liệu mẫu. Hình thứ hai minh họa tọa độ và kích thước các ô của WindowGrid.
 
 ![Chèn chữ vào ảnh mẫu](docs/screenshots/image-text.png)
 
-![Xem trước với nội dung và vị trí khác](docs/screenshots/image-preview.png)
-
-![Xem trước với cỡ và màu chữ khác](docs/screenshots/image-style.png)
+![Chia vùng hiển thị thành sáu ô với WindowGrid](docs/screenshots/winforms-window-grid.png)
 
 ## Giấy phép
 
